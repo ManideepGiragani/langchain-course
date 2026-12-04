@@ -18,6 +18,6 @@ if __name__ == "__main__":
         vector_type="dense",
         dimension=1536,  # OpenAIEmbeddings default (text-embedding-3-small)
         metric="cosine",
-        spec=ServerlessSpec(cloud="aws", region="us-east-1"),
+        spec=ServerlessSpec(cloud="aws", region="eu-central-1"),
     )
     print(f"Index '{index_name}' created")
